@@ -2049,7 +2049,7 @@ components:
           description: Tavi status
         disableIncomeEntry:
           type: boolean
-          description: Turns off manual income entry in Worklog; hides the Add/Edit Income buttons. Set to true automatically once a timesheet sync writes the user's income; an admin can switch it back off.
+          description: Turns off manual income entry in Worklog; hides the Add/Edit Income buttons. An admin sets this on another user's profile.
         phone:
           type: string
           description: Phone number
